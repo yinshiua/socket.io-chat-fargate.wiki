@@ -1,1 +1,1 @@
-Welcome to the socket.io-chat-fargate wiki!
+[Manage Docker Images with Amazon ECR](https://github.com/yinshiua/socket.io-chat-fargate/wiki/Managing-Docker-Images-with-Amazon-ECR)
