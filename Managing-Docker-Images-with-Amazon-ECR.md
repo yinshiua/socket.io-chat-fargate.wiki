@@ -1,4 +1,3 @@
-Welcome to the socket.io-chat-fargate wiki!
 ## Why use containers?
 * Portable 
 * Flexible
@@ -35,3 +34,7 @@ Dockerfile: https://github.com/yinshiua/socket.io-chat-fargate/blob/master/servi
 * CodeBuild
 * CodeDeploy
 * CloudFormation
+<TODO: Diagram>
+
+## Learn more about this app
+https://medium.com/containers-on-aws/making-my-socket-io-chat-app-production-ready-with-vue-js-dynamodb-codepipeline-and-codebuild-e6cd24b4b79e
