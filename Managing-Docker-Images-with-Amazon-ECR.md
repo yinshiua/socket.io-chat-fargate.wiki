@@ -12,11 +12,11 @@ Dockerfile: https://github.com/yinshiua/socket.io-chat-fargate/blob/master/servi
 
 ## Two ways to reference a container image
 * Mutable Docker image tag
-  * ubuntu:18.04
-  * ubuntu:latest
-  * myimage:dev
+  * `ubuntu:18.04`
+  * `ubuntu:latest`
+  * `myimage:dev`
 * Immutable SHA256 digest
-  * ubuntu@sha256: de774a3145f7ca4f0bd144c7d4ffb2931e0663…
+  * `ubuntu@sha256: de774a3145f7ca4f0bd144c7d4ffb2931e0663…`
 
 ## Why use Amazon Elastic Container Registry (ECR)?
 * Fully managed - eliminates the need to operate and scale the infrastructure required to power your container registry. There is no software to install and manage or infrastructure to scale.
