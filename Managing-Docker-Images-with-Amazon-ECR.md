@@ -8,7 +8,8 @@
 <TODO: more things>
 
 ## How to build an image?
-Dockerfile: https://github.com/yinshiua/socket.io-chat-fargate/blob/master/services/client/Dockerfile
+* Dockerfile: https://github.com/yinshiua/socket.io-chat-fargate/blob/master/services/client/Dockerfile
+* Build an image: `docker build -t fargate-chat-demo:v1 services/client/`
 
 ## Two ways to reference a container image
 * Mutable Docker image tag
@@ -26,15 +27,14 @@ Dockerfile: https://github.com/yinshiua/socket.io-chat-fargate/blob/master/servi
 
 ## How to push an image to ECR?
 * Registry login: `$(aws ecr get-login --no-include-email)`
-* Tag image: `docker tag <image> <ecr_image_uri>/<image_name>`
-* Push image: `docker push <ecr_image_uri>/<image_name>`
+* Tag image: `docker tag fargate-chat-demo:v1 012345678901.dkr.ecr.us-east-2.amazonaws.com/fargate-chat-demo:v1`
+* Push image: `docker push 012345678901.dkr.ecr.us-east-2.amazonaws.com/fargate-chat-demo:v1`
 
 ## How to automate deployments?
 * CodePipeline
 * CodeBuild
 * CodeDeploy
 * CloudFormation
-<TODO: Diagram>
 
 ## Setup an application yourself
 See [instructions](https://github.com/yinshiua/socket.io-chat-fargate/blob/master/docs/deploy.md).
