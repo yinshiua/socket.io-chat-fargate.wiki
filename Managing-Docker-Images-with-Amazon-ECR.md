@@ -5,7 +5,7 @@
 * Efficient
 
 ## Registries, repositories, and images 
-<TODO: more things>
+
 
 ## How to build an image?
 * Dockerfile: https://github.com/yinshiua/socket.io-chat-fargate/blob/master/services/client/Dockerfile
