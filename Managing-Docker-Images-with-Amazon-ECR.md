@@ -40,4 +40,4 @@
 See [instructions](https://github.com/yinshiua/socket.io-chat-fargate/blob/master/docs/deploy.md).
 
 ## Learn more about this app
-https://medium.com/containers-on-aws/making-my-socket-io-chat-app-production-ready-with-vue-js-dynamodb-codepipeline-and-codebuild-e6cd24b4b79e
+https://medium.com/containers-on-aws/making-my-socket-io-chat-app-production-ready-with-vue-js-dynamodb-codepipeline-and-codebuild-e6cd24b4b79e 
